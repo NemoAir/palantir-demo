@@ -1,6 +1,7 @@
 {
   "name": "palantir-demo",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "test": "pnpm --filter engine test",

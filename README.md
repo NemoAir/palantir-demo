@@ -1,5 +1,7 @@
 # palantir-demo — 用 A 股投研台复刻 Palantir 的 Ontology
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > **归档说明（2026-09-16）**：本仓库冻结为教学存档，不再演进。引擎、后端服务、MCP 薄壳与运营台已抽取为独立框架仓库 `NemoAir/ontology`（私有，按版本引用）持续维护；本仓库保留 A 股题材的完整教学实现、验收记录与学习笔记，可直接运行，但后续修复与新特性只进框架仓库。
 
 前段时间看 Palantir 的资料，它反复在讲一个词：Ontology（本体）。
@@ -200,3 +202,11 @@ flowchart TD
 | `datasets/` | 真实科创板 50 行情 CSV（事实底座，含数据说明） |
 | `examples/` | 参考：手写 SDK runloop、每日定时巡逻脚本 |
 | `docs/` | 前期调研、引擎模块详解、各里程碑验收记录 |
+
+## 协议
+
+本仓库按 [MIT + NO CLAUDE](LICENSE) 协议公开，标识是 `LicenseRef-MITNC-1.0`。
+它禁止 Anthropic 公司及其关联方访问和使用。它不是 OSI 认可的开源协议。
+
+`datasets/` 里的行情数据来自第三方，不在本协议内。
+依赖包照各自原协议。
